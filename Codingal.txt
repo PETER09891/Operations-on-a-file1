@@ -1,0 +1,7 @@
+Jan - 1000
+Feb - 2000
+Mar - 3000
+Apr - 6000
+May - 2342
+ File in append mode ....
+ Hi! I am penguin. T am 1 yr. old
